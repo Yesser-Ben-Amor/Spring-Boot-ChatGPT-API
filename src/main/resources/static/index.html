@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT Koch-Assistent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>🍳 ChatGPT Koch-Assistent</h1>
+    <p>Gib deine Zutaten ein und lass dir ein leckeres Rezept vorschlagen!</p>
+
+    <div class="input-group">
+        <label for="ingredients">Deine Zutaten (durch Kommas getrennt):</label>
+        <textarea id="ingredients" placeholder="z.B. Tomaten, Mozzarella, Basilikum, Olivenöl..."></textarea>
+    </div>
+
+    <button id="analyzeButton">Rezept generieren ♨️</button>
+
+    <div class="loading" id="loading">
+        <p>ChatGPT analysiert deine Zutaten und kreiert ein Rezept... ⏳</p>
+    </div>
+
+    <div class="result" id="result">
+        <h3 id="resultTitle">Rezept Vorschlag</h3>
+        <div id="resultContent"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
