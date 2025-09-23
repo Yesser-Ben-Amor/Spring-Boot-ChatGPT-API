@@ -202,3 +202,51 @@ button:disabled {
         font-size: 14px;
     }
 }
+.preparation-section {
+    margin: 20px 0;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 4px solid #17a2b8;
+}
+
+.preparation-section h4 {
+    color: #17a2b8;
+    margin-bottom: 10px;
+}
+
+.preparation-text {
+    white-space: pre-wrap;
+    line-height: 1.6;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.recipe-header h3 {
+    color: #2c3e50;
+    margin: 15px 0 10px 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ecf0f1;
+}
+
+/* Schritt-für-Schritt Anleitung */
+.preparation-text strong {
+    color: #e74c3c;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .preparation-section {
+        padding: 10px;
+        margin: 15px 0;
+    }
+
+    .preparation-text {
+        padding: 10px;
+        font-size: 13px;
+    }
+}
